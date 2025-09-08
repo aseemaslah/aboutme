@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Me | Aseem Aslah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="#about">About</a> |
+        <a href="#skills">Skills</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <header>
+        <h1>About Me</h1>
+    </header>
+
+    <main>
+        <div class="main-content card">
+            <section id="about">
+            <p>
+              My name is <em>Aseem Aslah</em>. I am a <em>motivated</em> and curious learner with a passion for 
+              technology and creativity. I enjoy developing new skills, solving problems, and contributing 
+              to meaningful projects. Always eager to learn and adapt, I thrive in environments that 
+              encourage growth and innovation.
+                </p>
+                <img src="image1.png" alt="Profile photo of Aseem Aslah">
+
+                <audio controls>
+                    <source src="media/dark-mystery-intro-352303.mp3" type="audio/mp3">
+                    Your browser does not support the audio element. 
+                    <a href="media/dark-mystery-intro-352303.mp3">Download audio</a>.
+                </audio>
+
+                <video src="media/video1.mp4" loop controls poster="media/image2.png" width="620" height="350">
+                    Your browser does not support the video element. 
+                    <a href="media/video1.mp4">Download video</a>.
+                </video>
+            </section>
+            <div class="right-column card">
+                <article id="skills">
+                    <h2>Skills</h2>
+                    <p>
+                        Skills are more than just abilities — they are the building blocks of how I approach challenges, 
+                        solve problems, and grow in both personal and professional settings.
+                    </p>
+                    <ul>
+                        <li>Adaptability</li>
+                        <li>Communication</li>
+                        <li>Critical Thinking</li>
+                    </ul>
+                </article>
+
+                <section id="contact">
+                    <h2>Contact Me</h2>
+                    <form method="post" action="#">
+                        <div>
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="username" required>
+                        </div>
+                        <div>
+                            <label for="mail">Email</label>
+                            <input type="email" id="mail" name="email" required>
+                        </div>
+                        <div>
+                            <label for="msg">Message</label>
+                            <textarea id="msg" name="message" rows="4" required></textarea>
+                        </div>
+                        <div>
+                            <button type="submit">Send Message</button>
+                        </div>
+                    </form>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Aseem Aslah | About Me | aseemaslah@gmail.com</p>
+    </footer>
+</body>
+</html>
